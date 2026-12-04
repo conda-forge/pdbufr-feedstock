@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pdbufr
-  version: "0.16.0"
+  version: "0.17.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: baea51938ed8cc13e72b73b38601a9a6ab851b3408276ada4704a91255ce4ed1
+  sha256: 32980c971d5f3a8dca21b99398e217f9dc2522b99df61603efe684a127373b4b
 
 build:
   number: 0
